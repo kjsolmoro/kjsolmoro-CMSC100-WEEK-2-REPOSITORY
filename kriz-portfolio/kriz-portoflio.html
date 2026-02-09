@@ -3,7 +3,8 @@
 <html>
   <head>
     <title>Kriz Portfolio</title>
-    <link rel="stylesheet" type="text/css" href="flex.css" />
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="style.css" />
 
   </head>
 
@@ -11,11 +12,14 @@
     
     <nav> <!--navigation bar -->
     <div class="nav_bar" >
-        <a>logo</a> <!--place logo here later-->
-        <a>Profile</a>
-        <a>Projects</a>
-        <a>About</a>
-        <a>Contact</a>
+        <ul>
+            <li id="logo"><img id="logoImg" alt="Logo" src="assets/Logo.png"></li>
+            <li><a href="#landingPage">Introduction</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contacts">Contact</a></li>      
+            
+        </ul>
     </div>
     </nav> <!--end of navigation bar-->
 
@@ -24,23 +28,27 @@
         <h1 id="heroText">KRIZ</h1>
     </div>
 
+    <!--this will be used for a wave transition between the two parts-->
+    <div id="transition"></div>
+
     <!--This part will contain the developer's past projects-->
-    <div class="flex-container" id="projects">
+    <div id="projects">
         <h2 class=""heading2>Projects</h2>
+        <div class="flex-container">
+            <div class="projBubble">
+                <h3 class="projTitle">Blender Donut</h3>
+                <img>
+            </div>
 
-        <div class="projBubble">
-            <h3 class="projTitle">Blender Donut</h3>
-            <img>
-        </div>
+            <div class="projBubble">
+                <h3 class="projTitle">Pollution Projects Optimizer</h3>
+                <img>
+            </div>
 
-        <div class="projBubble">
-            <h3 class="projTitle">Pollution Projects Optimizer</h3>
-            <img>
-        </div>
-
-        <div class="projBubble">
-            <h3 class="projTitle">Hotel Forms</h3>
-            <img>
+            <div class="projBubble">
+                <h3 class="projTitle">Hotel Forms</h3>
+                <img>
+            </div>
         </div>
         
     </div>
@@ -69,7 +77,7 @@
 
     <!--REMEMBER TO MODIFY!!!-->
     <!--This part will contain the developer's contact details-->
-    <div class="flex-container">
+    <div class="flex-container" id="contacts">
         <h2 class="heading2">Contacts</h2>
 
         <h3 class="contactDetails">Email</h3>
