@@ -9,6 +9,11 @@
     src: url('fonts/Inter.ttf');
 } 
 
+@font-face {
+    font-family: 'Inter Semibold';
+    src: url('fonts/Inter.ttf');
+} 
+
 * {
   margin: 0;
   padding: 0;
@@ -22,6 +27,12 @@ body {
 
 .flex-container {
     display: flex;
+    flex-direction: row;
+    padding: 15px;
+    margin: 5px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    text-align: center;
 }
 
 h2 {
@@ -30,7 +41,16 @@ h2 {
     color: white;
     text-shadow: 0px 0px 7px white;
     text-align: center;
+    width:100%;
 
+}
+
+h3 {
+    font-family: 'Inter Semibold';
+    font-size: 50px;
+    padding: 10px;
+    text-align: center;
+    color: white;
 }
 
 /*For the nav bar*/
@@ -55,16 +75,17 @@ h2 {
   margin-left: 15px;
 }
 
-ul li a {
+.nav_bar ul li a {
   display: block;
   color: white;
   text-align: center;
   padding: 10px;
   text-decoration: none;
   border-radius: 15px;
+  transition: ease-in 0.3s;
 }
 
-ul li a:hover{
+.nav_bar ul li a:hover{
   background-color: white;
   color: rgba(16, 27, 57, 1);
   filter: drop-shadow(0px 0px 7px rgba(255, 255, 255, 0.7));
@@ -118,7 +139,7 @@ ul li a:hover{
 /*Projects Page*/
 #projects {
     margin-top: -320px;
-   background-image: url('assets/projBg.png');
+    background-image: url('assets/projBg.png');
     width: 100%;
     height: 100%;
     background-size: cover;
@@ -127,3 +148,191 @@ ul li a:hover{
     min-height: 100vh; 
     padding-top: 50px;
 }
+
+#projects h2 {
+    text-shadow: 0px 0px 10px  rgba(23, 50, 107, 0.5);
+}
+
+.projBubble {
+    text-align: center;
+    width: 300px;
+    height: 300px;
+    z-index: 13;
+    background-size: cover;
+    background-position: center;
+    margin: 30px;
+    transition: ease-in 0.3s;
+}
+
+.projBubble a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Alexana';
+    text-shadow: 0px 0px 15px rgba(23, 50, 107, 1);
+    transition: ease-in 0.3s;
+}
+
+.projBubble a:hover {
+    text-decoration: none;
+    text-shadow: 0px 0px 15px rgb(255, 255, 255, 1);
+    font-size: 25px;
+    transition: ease-in 0.3s;
+}
+
+.projBubble:hover {
+    transition: ease-in 0.3s;
+    width: 325px;
+    height:325px;
+}
+
+.projTitle {
+    font-size: 20px;
+    margin-top: 125px;
+}
+
+/*setting the individual projects*/
+#proj1 {
+    background-image: url('projects/donut.png');
+}
+
+#proj1:hover {
+    background-image: url('projects/donut_glow.png');
+}
+
+#proj2 {
+    background-image: url('projects/katharpolis.png');
+}
+
+#proj2:hover {
+    background-image: url('projects/katharpolis_glow.png');
+}
+
+#proj3 {
+    background-image: url('projects/forms.png');
+}
+
+#proj3:hover {
+    background-image: url('projects/forms_glow.png');
+}
+
+#proj4 {
+    background-image: url('projects/drink.png');
+}
+
+#proj4:hover {
+    background-image: url('projects/drink_glow.png');
+}
+
+#proj5 {
+    background-image: url('projects/plant.png');
+}
+
+#proj5:hover {
+    background-image: url('projects/plant_glow.png');
+}
+
+#proj6 {
+    background-image: url('projects/mushroom.png');
+}
+
+#proj6:hover {
+    background-image: url('projects/mushroom_glow.png');
+}
+
+/*About Page*/
+#about {
+    background: #0d062b;
+    background: linear-gradient(180deg, rgba(13, 6, 43, 1) 0%, rgba(30, 85, 120, 1) 90%);
+    text-shadow: 0px 0px 10px white;
+    padding-top: 50px;
+}
+
+/*---For the logos---*/
+.flex-item img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+}
+/*--------------------*/
+
+#myPic img {
+    height: 300px;
+    width: 300px;
+}
+
+#languages {
+   flex-direction: column;
+   align-items: center;
+}
+
+#languages h3 {
+    width: 100%;
+}
+
+#languages > div {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.flex-item2 {
+    display: flex;
+    flex-direction: column;
+    transition: ease-in 0.3s;
+}
+
+/*------------Flex items--------------*/
+.flex-item ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 10;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: white;
+    font-family: 'Inter Light';
+    flex-wrap: wrap;
+}
+
+.flex-item li {
+    background-color: rgba(16, 27, 57, 1);
+    border-radius: 15px;
+    padding:10px;
+    text-align: center;
+}
+
+.flex-item ul li:hover {
+    background-color: white;
+    color: rgba(16, 27, 57, 1);
+    filter: drop-shadow(0px 0px 2px white);
+    transition: ease-in 0.3s;
+}
+/*----------------------------------------*/
+
+
+/*Contact*/
+#contacts{
+    background: rgba(30, 85, 120, 1);
+    background: linear-gradient(180deg, rgba(30, 85, 120, 1) 0%, rgba(255, 245, 171, 1) 83%);
+    text-shadow: 0px 0px 10px white;
+    padding-top: 50px;
+}
+
+#contacts a {
+    text-decoration: none;
+    color: white;
+}
+
+#contacts a:hover {
+    color: rgba(16, 27, 57, 1);
+}
+/*
+#contacts ul li{
+    font-family: 'Inter Light';
+    list-style: none;
+    color: white;
+    font-size: 20px;
+}
+
+
+
