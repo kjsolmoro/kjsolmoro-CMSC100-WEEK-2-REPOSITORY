@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Kriz Portfolio</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="style.css" />
+
+  </head>
+
+  <body> <!--start of body-->
+    
+    <nav> <!--navigation bar -->
+    <div class="nav_bar" >
+        <ul>
+            <li id="logo"><img id="logoImg" alt="Logo" src="assets/Logo.png"></li>
+            <li><a href="#landingPage">Introduction</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contacts">Contact</a></li>      
+            
+        </ul>
+    </div>
+    </nav> <!--end of navigation bar-->
+
+    <!--this will be the landing page-->
+    <div id="landingPage">
+        <h1 id="heroText">KRIZ</h1>
+    </div>
+
+    <!--this will be used for a wave transition between the two parts-->
+    <div id="transition"></div>
+
+    <!--This part will contain the developer's past projects-->
+    <div id="projects">
+        <h2 class=""heading2>Projects</h2>
+        <div class="flex-container">
+            <div class="projBubble" id="proj1">
+                <h3 class="projTitle"><a href="https://drive.google.com/file/d/1WT-bF0irGySBwZISGZP4-gyPLrEcLsy4/view?usp=drive_link" target="_blank">Blender Donut</a></h3>
+            </div>
+
+            <div class="projBubble" id="proj2">
+                <h3 class="projTitle"><a href="https://kjsolmoro.shinyapps.io/Katharpolis/" target="_blank">Pollution Optimizer</a></h3>
+            </div>
+
+            <div class="projBubble" id="proj3">
+                <h3 class="projTitle"><a href="https://kjsolmoro.github.io/ITEA-delivery-form/" target="_blank">Hotel Forms</a></h3>
+            </div>
+
+            <div class="projBubble" id="proj4">
+                <h3 class="projTitle"><a href="https://drive.google.com/file/d/1m1toaQq5DS2v_EEy4JTpV4nMEDP0vQa3/view?usp=drive_link" target="_blank">Gradient Soda</a></h3>
+            </div>
+
+            <div class="projBubble" id="proj5">
+                <h3 class="projTitle"><a href="https://github.com/kjsolmoro/Garden-Of-Babylon" target="_blank">Plant<br> Management<br> System</a></h3>
+            </div>
+
+            <div class="projBubble" id="proj6">
+                <h3 class="projTitle"> <a href="https://drive.google.com/file/d/194UQJPQ-KFPDI0WwJe8JRndN8nWalweD/view?usp=drive_link" target="_blank">Fireflies</a></h3>
+            </div>
+
+        </div>
+        
+    </div>
+
+
+    <!--This part will contain information about the portfolio owner (me)-->
+    <div id="about">
+        <h2 class="heading2">About Me</h2>
+        <div class="flex-container">
+            <section class="flex-item" id="myPic"> <!--where my picture will be placed-->
+                <h3>Personal Info</h3> <!--Personal information such as name, place of study-->
+                <img src="assets/dp_glow.png">
+                <ul>
+                    <li>Name: Kriztian Mer J. Solmoro</li>
+                    <li>Origin: Laguna, Philippines</li>
+                    <li>School: University of the Philippines Los Banos</li>
+                    <li>Hobbies: Movies, Poetry, Video Games, Drawing</li>
+                </ul>
+            </section>
+            <section class="flex-item">
+                <h3>Interests</h3> <!--branches that the developer is interested in (ie web development, data science, etc)-->
+                <ul>
+                    <li>Web Development</li>
+                    <li>UI/UX Design</li>
+                    <li>Graphics and Animation</li>
+                    <li>Video Editing</li>
+                    <li>Game Development</li>
+                    <li>Digital Art</li>
+                    <li>Mobile App Development</li>
+                    <li>Data Analysis</li>
+                </ul>
+            </section>
+            <section class="flex-item" id="languages">
+                <h3>Languages <br>& Software</h3> <!--languages like C, software like blender and others-->
+                <div class="flex-item2">
+                    <ul>
+                        <li><img src="logos/blender.png">Blender</li>
+                        <li><img src="logos/C.png">C</li>
+                        <li><img src="logos/Dart.png">Dart</li>
+                        <li><img src="logos/Flutter.png">Flutter</li>
+                        <li><img src="logos/HTML.png">HTML</li>
+                    </ul>
+                </div>
+                <div class="flex-item2">
+                    <ul>
+                        <li><img src="logos/CSS.png">CSS</li>
+                        <li><img src="logos/Java.png">Java</li>
+                        <li><img src="logos/Javascript.png">Javascript</li>
+                        <li><img src="logos/Python.png">Python</li>
+                        <li><img src="logos/R.png">R</li>
+                    </ul>
+                </div>      
+            </section>
+        </div>
+    </div>
+
+    <!--This part will contain the developer's contact details-->
+    <div id="contacts">
+        <div class="flex-container">
+            <h2 class="heading2">Contacts</h2>
+            <div class="flex-item">
+                <h3>Emails</h3>
+                <ul class="flex-item2" id="emails">
+                    <li>kjsolmoro@up.edu.ph</li>
+                    <li>kriztian.solmoro@gmail.com</li>
+                    <li>kriztian.mer.solmoro@outlook.com</li>
+                </ul>
+            </div>
+            <div class="flex-item">
+                <h3>Links</h3> <!--Image links for my socials-->
+                <ul class="flex-item2" id="links">
+                    <li><a href="https://github.com/kjsolmoro" target="_blank"><img src="logos/Github.png"> Github</a></li>
+                    <li><a href="https://www.facebook.com/kriztian.solmoro" target="_blank"><img src="logos/Facebook.png"> Facebook</a></li>
+                    <li><a href="https://www.instagram.com/sol.adven?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank"><img src="logos/Instagram.png"> Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+   
+  </body> <!--End of body-->
+
+</html>
